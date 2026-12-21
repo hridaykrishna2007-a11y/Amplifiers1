@@ -15,7 +15,7 @@ This is a custom designed PCB which uses LM741 Operaational amplifier to demonst
 ![alt text](Images/BRender.png)
 This is a 2 layer PCB.  
 
-**PCB FILES HERE:** [Link](https://github.com/hridaykrishna2007-a11y/Amplifiers1/tree/main/PCB)
+**PCB FILES HERE:** [Link](https://github.com/hridaykrishna2007-a11y/Amplifiers1/tree/main/PCB%20Files)
 
 ## ***Schematics***  
   ![alt text](Images/Schematics.png)
