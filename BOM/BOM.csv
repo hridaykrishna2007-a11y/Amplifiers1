@@ -1,8 +1,8 @@
 Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
-Custom PCB (MOQ=5),PCB,1,1500.00,1500.00,https://www.lioncircuits.com/,Lion Circuits,Grant,
+Custom PCB (MOQ=5),PCB,1,1300.00,1300.00,https://www.lioncircuits.com/,Lion Circuits,Grant,
 LM741 pack of 5,Part,1,69.00,69.00,http://robocraze.com/products/lm-741-op-amp-ic-pack-of-5?_pos=1&_psq=lm741&_psid=3adb97dd2&_ss=e,RoboCraze,Grant,
 Resistor kit,Part,1,45.00,45.00,https://robocraze.com/products/resistor-box?_pos=1&_sid=afce46b50&_ss=r,RoboCraze,Grant,
 Male Headers,Part,2,8.00,16.00,https://robocraze.com/products/40x1-pin-2-54mm-pitch-male-berg-strip?_pos=2&_sid=3cf8784e6&_ss=r,RoboCraze,Grant,
 Shipping in robocraze,Shipping,1,49.00,49.00,,Robocraze,Grant,
 8 pin ic socket,Part,5,4.00,20.00,https://robocraze.com/products/8-pin-ic-base?_pos=1&_psq=8+pin+ic+s&_psid=9eeb2da19&_ss=e,,Grant,
-Total,,,,1699.00,,,,
+Total,,,,1499.00,,,,
