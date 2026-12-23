@@ -60,6 +60,9 @@ Easy Peasy.
 |Total                |        |        |                |1699.00         |                                                                                                |             |       |     |
 
 
+View the full dataset in [BOM.csv](BOM/BOM.csv).
+
+
 
 ## CREDITS:
 - Kicad
